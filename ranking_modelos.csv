@@ -1,0 +1,9 @@
+Modelo,RMSE (US$),MAE (US$),MAPE (%)
+"7. ARIMA (5,1,0)",5.07,3.49,3.1
+2. Regressão Linear (Ridge),5.07,3.53,3.15
+6. LightGBM,5.12,3.57,3.19
+1. Baseline (Naive D-1),5.14,3.52,3.14
+3. ElasticNet,5.14,3.55,3.17
+5. XGBoost,5.28,3.74,3.33
+4. Random Forest,5.37,3.82,3.39
+8. Prophet,26.8,23.49,19.98
